@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- default: no cleartext -->
+    <base-config cleartextTrafficPermitted="false" />
+    <!-- allow cleartext only for the dev host -->
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">dev.example.com</domain>
+    </domain-config>
+</network-security-config>
